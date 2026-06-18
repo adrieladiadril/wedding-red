@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#3f0027;
+    font-family:'Cormorant Garamond', serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.invitation{
+    position:relative;
+    width:100%;
+    max-width:800px;
+    background:
+    repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,.03) 0px,
+        rgba(255,255,255,.03) 2px,
+        transparent 2px,
+        transparent 40px
+    ),
+    #4c002f;
+    overflow:hidden;
+    padding:70px 40px;
+    border-radius:8px;
+}
+
+/* Ornamen Tengah */
+.content{
+    position:relative;
+    background:#420022;
+    border-radius:250px 250px 0 0;
+    padding:70px 40px 60px;
+    text-align:center;
+    color:#f7e3c6;
+    z-index:2;
+}
+
+.ornament{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.family{
+    font-size:2rem;
+    margin-bottom:35px;
+}
+
+.names{
+    font-family:'Cinzel', serif;
+    font-size:4rem;
+    line-height:1.4;
+    margin-bottom:35px;
+}
+
+.amp{
+    font-size:3rem;
+    display:block;
+}
+
+.desc{
+    font-size:2rem;
+    max-width:600px;
+    margin:auto;
+    line-height:1.4;
+}
+
+.date-block{
+    margin-top:50px;
+}
+
+.month{
+    font-family:'Cinzel', serif;
+    letter-spacing:4px;
+    font-size:2.5rem;
+}
+
+.date-row{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:25px;
+    margin:20px 0;
+}
+
+.side{
+    border-top:2px solid #f7e3c6;
+    border-bottom:2px solid #f7e3c6;
+    padding:10px 20px;
+    min-width:180px;
+    font-family:'Cinzel', serif;
+    font-size:1.5rem;
+}
+
+.date{
+    font-size:5rem;
+    font-weight:700;
+}
+
+.year{
+    font-size:2rem;
+    letter-spacing:6px;
+}
+
+.location{
+    margin-top:40px;
+    font-size:1.8rem;
+    line-height:1.5;
+}
+
+.rsvp{
+    margin-top:60px;
+    font-size:1.6rem;
+}
+
+.phone{
+    margin-top:8px;
+    font-size:1.4rem;
+}
+
+/* Floral Decorations */
+.flower{
+    position:absolute;
+    width:220px;
+    opacity:.95;
+    z-index:1;
+}
+
+.top-left{
+    top:-20px;
+    left:-30px;
+}
+
+.top-right{
+    top:-20px;
+    right:-30px;
+    transform:scaleX(-1);
+}
+
+.bottom-left{
+    bottom:-20px;
+    left:-30px;
+}
+
+.bottom-right{
+    bottom:-20px;
+    right:-30px;
+    transform:scaleX(-1);
+}
+
+/* Border motif */
+.border-top,
+.border-bottom{
+    position:absolute;
+    left:0;
+    width:100%;
+    text-align:center;
+    color:#f7e3c6;
+    font-size:40px;
+    letter-spacing:6px;
+}
+
+.border-top{
+    top:10px;
+}
+
+.border-bottom{
+    bottom:10px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .invitation{
+        padding:50px 15px;
+    }
+
+    .content{
+        padding:50px 20px;
+        border-radius:120px 120px 0 0;
+    }
+
+    .family{
+        font-size:1.4rem;
+    }
+
+    .names{
+        font-size:2.2rem;
+    }
+
+    .desc{
+        font-size:1.3rem;
+    }
+
+    .month{
+        font-size:1.8rem;
+    }
+
+    .date{
+        font-size:3rem;
+    }
+
+    .side{
+        min-width:110px;
+        font-size:1rem;
+    }
+
+    .year{
+        font-size:1.3rem;
+    }
+
+    .location{
+        font-size:1.3rem;
+    }
+
+    .rsvp{
+        font-size:1.2rem;
+    }
+
+    .flower{
+        width:130px;
+    }
+}
+
+@media(max-width:480px){
+
+    .date-row{
+        gap:10px;
+    }
+
+    .side{
+        min-width:90px;
+        padding:8px;
+        font-size:.9rem;
+    }
+
+    .names{
+        font-size:1.8rem;
+    }
+
+    .date{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="invitation">
+
+    <!-- Ganti dengan gambar bunga PNG transparan -->
+    <img class="flower top-left" src="https://i.imgur.com/TcL6b0B.png" alt="">
+    <img class="flower top-right" src="https://i.imgur.com/TcL6b0B.png" alt="">
+    <img class="flower bottom-left" src="https://i.imgur.com/TcL6b0B.png" alt="">
+    <img class="flower bottom-right" src="https://i.imgur.com/TcL6b0B.png" alt="">
+
+    <div class="border-top">❈ ❈ ❈ ❈ ❈ ❈ ❈</div>
+
+    <div class="content">
+
+        <div class="ornament">ॐ</div>
+
+        <div class="family">
+            Together with their families
+        </div>
+
+        <div class="names">
+            PRERNA SINGH
+            <span class="amp">&</span>
+            SUMIT GUPTA
+        </div>
+
+        <div class="desc">
+            cordially invite you to join the occasion of
+            their joyous commitment on
+        </div>
+
+        <div class="date-block">
+
+            <div class="month">JULY</div>
+
+            <div class="date-row">
+                <div class="side">SUNDAY</div>
+
+                <div class="date">28</div>
+
+                <div class="side">AT 8AM</div>
+            </div>
+
+            <div class="year">2024</div>
+
+        </div>
+
+        <div class="location">
+            at<br>
+            <strong>123 ANYWHERE ST, ANY CITY,<br>ST 12345</strong>
+        </div>
+
+        <div class="rsvp">
+            Kindly RSVP before 17th June on
+            <div class="phone">+123-456-7890</div>
+        </div>
+
+    </div>
+
+    <div class="border-bottom">❈ ❈ ❈ ❈ ❈ ❈ ❈</div>
+
+</div>
+
+</body>
+</html>
